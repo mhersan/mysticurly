@@ -24,8 +24,8 @@ export const List = (): React.ReactNode => {
                     Prepara tu maleta
                 </h1>
 
-                <p className={`eagle-lake-regular ${styles.message}`}>
-                    <ul>
+                <div className={`eagle-lake-regular ${styles.message}`}>
+                    <ul className={styles['list']}>
                         <li>Pijama (opcional)</li>
                         <li>Mechero</li>
                         <li>Bañador/bikini</li>
@@ -45,7 +45,7 @@ export const List = (): React.ReactNode => {
                         <li>Pendientes de aro</li>
                         <li>Cantimplora</li>
                     </ul>
-                </p>
+                </div>
             </>
         );
     };
